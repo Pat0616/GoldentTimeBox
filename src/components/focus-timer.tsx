@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import { Play, Pause, RotateCcw, Check } from 'lucide-react';
+import { Play, Pause, RotateCcw } from 'lucide-react';
 import { Button } from '../components/ui/button';
 
 interface FocusTimerProps {
@@ -119,7 +119,7 @@ export function FocusTimer({ onSessionComplete }: FocusTimerProps) {
         <div className="flex gap-4 flex-wrap justify-center w-full">
           <Button
             onClick={handleStartPause}
-            className="bg-primary hover:bg-primary/90 text-white font-bold px-10 py-3 h-auto rounded-lg flex items-center gap-2 shadow-lg text-base md:text-lg"
+            className="bg-primary hover:bg-primary/90 text-black font-bold px-10 py-3 h-auto rounded-lg flex items-center gap-2 shadow-lg text-base md:text-lg"
             disabled={!sessionStarted && timeRemaining < EIGHT_HOURS_SECONDS && isActive}
           >
             {isActive ? (

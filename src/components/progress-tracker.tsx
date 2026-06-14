@@ -1,6 +1,6 @@
 'use client';
 
-import { Crown, Zap, Shield, Flame, Star, Trophy } from 'lucide-react';
+import { Crown, Shield, Flame, Star, Trophy } from 'lucide-react';
 
 interface ProgressTrackerProps {
   sessionsCompleted: number;
